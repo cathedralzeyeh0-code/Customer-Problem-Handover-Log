@@ -1,7 +1,7 @@
-# Customer-Problem-Handover-Log 
+# Customer-Problem-Handover-Log ✍️
 An AI-assisted log that replaces a complaint book at a district water-utility office.
 
-**Problem:**  
+**Business Problem:**
 Complaints a cashier cannot solve are written in a book and passed on by word of mouth. Nobody can see who filed it, who holds it, or how long it has been open.
 
 **Solution:** 🧠
@@ -17,10 +17,10 @@ Google Forms, Google Sheets, Make, Gemini.
 **Test Run**🔄️
 8 records, 7 processed, 1 quarantined, 9 seconds.
 
-**Estimated Value**
+**Estimated Value** 📈
 About 117 staff hours a year (my estimates, not measured; a pilot would count them).
 
-**Limits**
+**Limits**⚠️
 - Needs staff to use the form
 - Records problems, does not fix them
 - AI tags need a spot check.
